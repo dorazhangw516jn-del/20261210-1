@@ -1,0 +1,13 @@
+{
+  "name": "multiplayer-island-server",
+  "version": "1.0.0",
+  "description": "使用 Express 與 Socket.io 的純記憶體多人遊戲伺服器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

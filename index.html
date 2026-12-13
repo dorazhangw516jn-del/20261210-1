@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D 小王子遊樂園</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. 載入 p5.js 與 Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+  <!-- 2. 載入場景模組（只寫一次，且要在 sketch.js 前面） -->
+      <script src="/socket.io/socket.io.js"></script>
+    <script>
+      if (typeof io === 'undefined') {
+        document.write('<script src="https://cdn.socket.io/4.8.1/socket.io.min.js"><\/script>');
+      }
+    </script>
+    <script src="scene.js"></script>
+
+  <!-- 3. 載入主程式（只寫一次） -->
+  <script src="sketch.js"></script>
+</body>
+</html>
